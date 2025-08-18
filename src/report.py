@@ -12,7 +12,7 @@ class Report:
         }
         
         response = requests.get(self.__url, headers=headersAuth)        
-        self.__reports = response.json()['data']['documents']        
+        self.__reports = response.json()['data']['documents']
         
     def set_token(self, token):
         self.__token = token
@@ -24,6 +24,6 @@ class Report:
         pass
     
     def get_reports(self):
-        return self.__reports
+        return self.__reports    
     
     
